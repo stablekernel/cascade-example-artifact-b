@@ -21,11 +21,11 @@ ci:
       environment: staging
   state:
     prerelease:
-      sha: 028e82b8453e323a7247999f1f229015077db839
-      version: v1.3.0-dryrun.247
-      committed_at: "2026-12-24T07:22:55Z"
+      sha: 00494c2a383abd7abe60968f2a7f65f05783d9bb
+      version: v0.1.0-rc.0
+      committed_at: "2026-12-24T16:10:23Z"
       committed_by: joshua-temple
       builds:
         widget-b:
-          sha: 028e82b8453e323a7247999f1f229015077db839
-          successful_sha: 028e82b8453e323a7247999f1f229015077db839
+          sha: 00494c2a383abd7abe60968f2a7f65f05783d9bb
+          successful_sha: 00494c2a383abd7abe60968f2a7f65f05783d9bb
